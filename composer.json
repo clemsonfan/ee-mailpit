@@ -1,0 +1,25 @@
+{
+  "name": "jxn/mail-pit",
+  "description": "ExpressionEngine addon that logs outgoing email locally",
+  "type": "library",
+  "require": {
+    "php": ">=8.2"
+  },
+  "require-dev": {
+    "humbug/php-scoper": "^0.18"
+  },
+  "autoload": {
+    "psr-4": {
+      "Jxn\\MailPit\\": "src/"
+    }
+  },
+  "scripts": {
+    "scope": "php-scoper add-prefix --config=scoper.inc.php --output-dir=build/scoped --force"
+  },
+  "config": {
+    "sort-packages": true,
+    "allow-plugins": {
+      "humbug/php-scoper": true
+    }
+  }
+}
